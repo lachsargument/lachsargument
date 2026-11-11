@@ -22,8 +22,8 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
         "OS": "macOS Sequoia 15.8.1"
       },
       "Google Pixel 9a": { "OS": "Android 17" },
-      "Panasonic CF-RZ6": { "OS": "Arch Linux" },
-      "Sony VAIO PCG-C1": { "OS": ["Adélie Linux", "9front"] }
+      "Panasonic CF-RZ6": { "OS": ["Windows 11 IoT LTSC", "Arch Linux"] },
+      "Sony VAIO PCG-C1": { "OS": ["Windows XP SP3", "FreeDOS", "Adélie Linux", "9front"] }
     },
     "others": {
       "Headphones": "Sony MDR-M1",
