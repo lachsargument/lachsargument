@@ -8,7 +8,7 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
 [![GitHub Roast score badge](https://ghfind.com/api/badge/lachsargument)](https://ghfind.com/u/lachsargument?ref=badge)
 -->
 
-<details><summary><b>equipments</b></summary>
+<details><summary><b>My Gear</b></summary>
 
 <br>
 
@@ -45,11 +45,13 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
 I'm not commit farming. I'm just tinkering with my side projects. `╥﹏╥`
 -->
 
+<!--
 Gadgets for macOS:
 
 | [**bookbinder**](https://github.com/lachsargument/bookbinder) | [**vid-compress**](https://github.com/lachsargument/vid-compress) | [**MenuProgress**](https://github.com/lachsargument/MenuProgress) | [**MenuCrypto**](https://github.com/lachsargument/MenuCrypto) | [**MenuClock**](https://github.com/lachsargument/MenuClock) |
 |---|---|---|---|---|
 | Binds or rebinds PDF files, or makes A5 booklets. | Compresses videos. Inspired by "In Defense of the Poor Image." | Menu bar countdown tool for tracking events. | Menu bar cryptocurrency price tracker. | Menu bar clock. Useful when you have to change the system timezone. |
+-->
 
 連絡先:
 
