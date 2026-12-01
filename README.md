@@ -8,6 +8,10 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
 [![GitHub Roast score badge](https://ghfind.com/api/badge/lachsargument)](https://ghfind.com/u/lachsargument?ref=badge)
 -->
 
+**Recent projects**:
+- [`shyake`](https://github.com/salmonization/shyake): an experiment in multi-agent workflows
+- [`ed2`](https://github.com/lachsargument/ed2): my hand-written `C` practice project
+
 <details><summary><b>My Gear</b></summary>
 
 <br>
