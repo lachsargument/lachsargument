@@ -61,7 +61,6 @@ Gadgets for macOS:
 
 ```json
 {
-  "Shyake": "khangai@shyake.eee.coffee",
   "Email": [
     "salmon.caffeine@gmail.com",
     "khangai@caffeine.ink"
