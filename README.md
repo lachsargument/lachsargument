@@ -43,7 +43,9 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
 
 </details>
 
+<!--
 `LOVE YOU <3`
+-->
 
 <!--
 I'm not commit farming. I'm just tinkering with my side projects. `╥﹏╥`
@@ -57,6 +59,11 @@ Gadgets for macOS:
 | Binds or rebinds PDF files, or makes A5 booklets. | Compresses videos. Inspired by "In Defense of the Poor Image." | Menu bar countdown tool for tracking events. | Menu bar cryptocurrency price tracker. | Menu bar clock. Useful when you have to change the system timezone. |
 -->
 
+GPG: `6A75 E0BF 95AF 37E3 D43E  B081 63C5 C720 321D ECAF`
+
+- [`keys.openpgp.org`](https://keys.openpgp.org/search?q=6A75E0BF95AF37E3D43EB08163C5C720321DECAF)
+- [`caffeine.ink`](https://caffeine.ink/key.asc)
+
 連絡先:
 
 ```json
@@ -67,8 +74,6 @@ Gadgets for macOS:
   ]
 }
 ```
-GPG: `6A75 E0BF 95AF 37E3 D43E  B081 63C5 C720 321D ECAF`
-
 <!--
 ここではないどこかに: [`freeCodeCamp`](https://www.freecodecamp.org/lachsargument)
 -->
