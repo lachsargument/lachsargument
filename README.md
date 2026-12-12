@@ -10,7 +10,7 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
 
 **Recent projects**:
 - [`shyake`](https://github.com/salmonization/shyake): an experiment in multi-agent workflows
-- [`ed2`](https://github.com/lachsargument/ed2): my hand-written `C` practice project
+- [`ed2`](https://github.com/lachsargument/ed2): human-written `C` practice project
 
 <details><summary><b>My Gear</b></summary>
 
