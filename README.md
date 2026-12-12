@@ -67,6 +67,8 @@ Gadgets for macOS:
   ]
 }
 ```
+GPG: `6A75 E0BF 95AF 37E3 D43E  B081 63C5 C720 321D ECAF`
+
 <!--
 ここではないどこかに: [`freeCodeCamp`](https://www.freecodecamp.org/lachsargument)
 -->
