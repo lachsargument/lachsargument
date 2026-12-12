@@ -12,36 +12,17 @@ Located in the United Communes of North Chekiang, Commonwealth of Goetsu.
 - [`shyake`](https://github.com/salmonization/shyake): an experiment in multi-agent workflows
 - [`ed2`](https://github.com/lachsargument/ed2): human-written `C` practice project
 
-<details><summary><b>My Gear</b></summary>
+**Computing**
 
-<br>
+- Primary: `MacBook Air M4` `24GB RAM` `Sequoia`
+- Copilot: `Panasonic CF-RZ6` `8GB RAM` `Arch Linux`
+- Mobile: `Pixel 9a` `Android 17`
 
-```jsonc
-{
-  "devices": {
-    "computing": {
-      "Apple MacBook Air": { // primary computing device
-        "Chip": "M4",
-        "RAM": 25769803776,
-        "OS": "macOS Sequoia 15.8.1"
-      },
-      "Google Pixel 9a": { "OS": "Android 17" },
-      "Panasonic CF-RZ6": { "OS": ["Windows 11 IoT LTSC", "Arch Linux"] },
-      "Sony VAIO PCG-C1": { "OS": ["Windows XP SP3", "FreeDOS", "Adélie Linux", "9front"] }
-    },
-    "others": {
-      "Headphones": "Sony MDR-M1",
-      "Floppy Disk Camera": "Sony MVC-FD200" // funny
-    }
-  },
-  "VPS": {
-    "Tencent Cloud": { "vCPU": 4, "RAM": 3832344576, "OS": "Rocky Linux 9.7" },
-    "GCP": { "type": "e2-micro", "RAM": 1011421184, "OS": "Debian GNU/Linux 13" }
-  }
-}
-```
+**Tooling**
 
-</details>
+- Terminal Emulator: `Ghostty`
+- Editor: `Neovim`
+- Web Browser: `Ungoogled Chromium`
 
 <!--
 `LOVE YOU <3`
@@ -59,11 +40,6 @@ Gadgets for macOS:
 | Binds or rebinds PDF files, or makes A5 booklets. | Compresses videos. Inspired by "In Defense of the Poor Image." | Menu bar countdown tool for tracking events. | Menu bar cryptocurrency price tracker. | Menu bar clock. Useful when you have to change the system timezone. |
 -->
 
-GPG: `6A75 E0BF 95AF 37E3 D43E  B081 63C5 C720 321D ECAF`
-
-- [`keys.openpgp.org`](https://keys.openpgp.org/search?q=6A75E0BF95AF37E3D43EB08163C5C720321DECAF)
-- [`caffeine.ink`](https://caffeine.ink/key.asc)
-
 連絡先:
 
 ```json
@@ -77,3 +53,5 @@ GPG: `6A75 E0BF 95AF 37E3 D43E  B081 63C5 C720 321D ECAF`
 <!--
 ここではないどこかに: [`freeCodeCamp`](https://www.freecodecamp.org/lachsargument)
 -->
+
+**GPG:** `6A75 E0BF 95AF 37E3 D43E  B081 63C5 C720 321D ECAF`
