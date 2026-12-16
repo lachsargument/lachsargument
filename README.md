@@ -1,16 +1,16 @@
 > You can call me `"khangai"` or whatever you like.
 
-GIS student. Knows a little `C`, `Python`, `Go`, and `TypeScript`.
+GIS student. Knows a little `C`, `Go`, `Python`, `SQL`, and `TypeScript`.
 
 **Recent projects**
 - [`shyake`](https://github.com/salmonization/shyake): an experiment in multi-agent workflows
-- [`ed2`](https://github.com/lachsargument/ed2): `C` practice project
+- [`ed2`](https://github.com/lachsargument/ed2): a practice project in `C` programming
 
 **Computing**
 
-- Primary: `MacBook Air M4` `24GB RAM` `Sequoia`
+- Primary: `MacBook Air M4` `24GB RAM` `macOS Sequoia`
 - Copilot: `Panasonic CF-RZ6` `8GB RAM` `Arch Linux`
-- Mobile: `Pixel 9a` `Android 17`
+- Mobile: `Pixel 9a` `8GB RAM` `stock Android 17`
 
 **Tooling**
 
