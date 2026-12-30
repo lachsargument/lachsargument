@@ -1,6 +1,6 @@
 > You can call me `"khangai"` or whatever you like.
 
-GIS student. Knows a little `C`, `Go`, `Python`, `SQL`, and `TypeScript`.
+GIS student. Knows a little `C`.
 
 **Recent projects**
 - [`shyake`](https://github.com/salmonization/shyake): an experiment in multi-agent workflows
