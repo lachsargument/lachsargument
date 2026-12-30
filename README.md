@@ -6,7 +6,7 @@ GIS student. Knows a little `C`.
 
 - Primary: `MacBook Air M4` `24GB RAM` `macOS Sequoia`
 - Copilot: `Panasonic CF-RZ6` `8GB RAM` `Arch Linux`
-- Mobile: `Pixel 9a` `8GB RAM` `stock Android 17`
+- Mobile: `Pixel 9a` `8GB RAM` `Android 17`
 
 **Tooling**
 
