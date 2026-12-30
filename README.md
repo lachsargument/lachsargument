@@ -2,10 +2,6 @@
 
 GIS student. Knows a little `C`.
 
-**Recent projects**
-- [`shyake`](https://github.com/salmonization/shyake): an experiment in multi-agent workflows
-- [`ed2`](https://github.com/lachsargument/ed2): a practice project in `C` programming
-
 **Computing**
 
 - Primary: `MacBook Air M4` `24GB RAM` `macOS Sequoia`
