@@ -5,14 +5,19 @@ GIS student. Knows a little `C`.
 **Computing**
 
 - Primary: `MacBook Air M4` `24GB RAM` `macOS Sequoia`
-- Copilot: `Panasonic CF-RZ6` `8GB RAM` `Arch Linux`
-- Mobile: `Pixel 9a` `8GB RAM` `Android 17`
+- Copilot: `Panasonic CF-RZ6` `Arch Linux`
+- Mobile: `Pixel 9a`
 
 **Tooling**
 
 - Terminal Emulator: `Ghostty`
 - Editor: `Neovim`
 - Web Browser: `Ungoogled Chromium`
+
+**Peripheral**
+
+- Keyboard: `HHKB Professional Classic`
+- Headphones: `Sony MDR-M1`
 
 <!--
 `LOVE YOU <3`
